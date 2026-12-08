@@ -1,0 +1,4 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+html,body,#root{margin:0;min-height:100%;width:100%;font-family:Inter,sans-serif;-webkit-font-smoothing:antialiased}body{overflow-x:hidden}#root{overflow-x:clip}::selection{color:#080D24;background:#C4A7FF}button,input,textarea{font-family:inherit}
