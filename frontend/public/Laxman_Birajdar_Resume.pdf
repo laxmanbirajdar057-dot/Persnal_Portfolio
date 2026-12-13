@@ -1,0 +1,72 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 3585 >>
+stream
+BT /F2 18 Tf 50 760 Td (LAXMAN BIRAJDAR) Tj ET
+BT /F2 11 Tf 50 740 Td (AI Engineer | Generative AI | Python | AWS | AI Automation) Tj ET
+BT /F1 9 Tf 50 724 Td (Email: laxmanbirajdar057@gmail.com  |  GitHub: github.com/laxmanbirajdar057-dot  |  LinkedIn: linkedin.com/in/laxman-birajdar) Tj ET
+0.6 w 50 714 m 562 714 l S
+BT /F2 11 Tf 50 698 Td (PROFESSIONAL SUMMARY) Tj ET
+BT /F1 9.5 Tf 50 683 Td (Electronics and Telecommunication Engineering graduate transitioning into AI Engineering, with practical exposure) Tj ET
+BT /F1 9.5 Tf 50 670 Td (to Python, AWS, LLM integrations, and AI-powered automation workflows. Focused on building intelligent) Tj ET
+BT /F1 9.5 Tf 50 657 Td (applications, automating business processes, and deploying reliable AI systems using cloud infrastructure.) Tj ET
+0.6 w 50 647 m 562 647 l S
+BT /F2 11 Tf 50 631 Td (PROFESSIONAL EXPERIENCE) Tj ET
+BT /F2 10 Tf 50 616 Td (AffinityX / Affinity Express - Junior Associate, Data Processor) Tj ET
+BT /F1 9.5 Tf 58 602 Td (- Working with Python-based data processing systems and business workflow automation.) Tj ET
+BT /F1 9.5 Tf 58 589 Td (- Understanding AI-powered purchase order automation workflows and document processing pipelines.) Tj ET
+BT /F1 9.5 Tf 58 576 Td (- Exploring LLM-powered information extraction, structured JSON generation, and schema validation.) Tj ET
+BT /F1 9.5 Tf 58 563 Td (- Learning cloud-based application architecture and reliable operational practices.) Tj ET
+0.6 w 50 553 m 562 553 l S
+BT /F2 11 Tf 50 537 Td (TECHNICAL SKILLS) Tj ET
+BT /F1 9.5 Tf 50 522 Td (Currently Working With: Python, SQL, LLMs, Prompt Engineering, Structured Output, FastAPI, Git, GitHub) Tj ET
+BT /F1 9.5 Tf 50 509 Td (Familiar With: Bash, RAG, AI Agents, LangChain, Streamlit, OpenAI API, Claude, PostgreSQL, MySQL, FAISS,) Tj ET
+BT /F1 9.5 Tf 50 496 Td (  ChromaDB, AWS \(EC2, S3, Lambda, IAM, CloudWatch, API Gateway\), Docker, GitHub Actions, CI/CD) Tj ET
+BT /F1 9.5 Tf 50 483 Td (Currently Learning: LangGraph, AWS Bedrock, LLM Evaluation, Terraform, Kubernetes, Prometheus, Grafana, LangSmith) Tj ET
+0.6 w 50 473 m 562 473 l S
+BT /F2 11 Tf 50 457 Td (PORTFOLIO ARCHITECTURE & PROJECT TRACKS \(IN DEVELOPMENT\)) Tj ET
+BT /F1 9.5 Tf 50 442 Td (1. Intelligent Purchase Order Processing System \(Proposed\): Python, OpenAI API, OCR, FastAPI, PostgreSQL, AWS) Tj ET
+BT /F1 9 Tf 58 429 Td (   PDF ingestion, line-item identification, structured JSON generation, and schema validation.) Tj ET
+BT /F1 9.5 Tf 50 416 Td (2. RAG-Based Document Assistant \(Planned\): Python, LangChain, OpenAI, FAISS / ChromaDB, Streamlit) Tj ET
+BT /F1 9 Tf 58 403 Td (   PDF extraction, chunking, embeddings, vector retrieval, and source-cited Q&A.) Tj ET
+BT /F1 9.5 Tf 50 390 Td (3. AI Agent Automation System \(Planned\): Python, LangGraph, LLM APIs, FastAPI) Tj ET
+BT /F1 9 Tf 58 377 Td (   Tool calling, multi-step workflows, API integrations, and human-in-the-loop approval.) Tj ET
+BT /F1 9.5 Tf 50 364 Td (4. AI Application on AWS \(Planned\): AWS Lambda, API Gateway, S3, DynamoDB, CloudWatch, Python) Tj ET
+BT /F1 9.5 Tf 50 351 Td (5. LLM Monitoring & Evaluation Dashboard \(Planned\): Python, PostgreSQL, LangSmith, Prometheus, Grafana) Tj ET
+0.6 w 50 341 m 562 341 l S
+BT /F2 11 Tf 50 325 Td (EDUCATION) Tj ET
+BT /F2 10 Tf 50 310 Td (Bachelor of Engineering - Electronics and Telecommunication Engineering) Tj ET
+BT /F1 9.5 Tf 58 297 Td (Rajiv Gandhi Institute of Technology, Mumbai) Tj ET
+BT /F2 10 Tf 50 282 Td (Diploma - Electronics Engineering) Tj ET
+BT /F1 9.5 Tf 58 269 Td (Government Polytechnic Mumbai) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000003888 00000 n 
+0000003958 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+4033
+%%EOF
