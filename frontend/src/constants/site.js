@@ -124,7 +124,7 @@ export const experience = [
         id: "exp-01",
         period: "CURRENT ROLE",
         company: "AffinityX / Affinity Express",
-        role: "Junior Associate – Data Processor",
+        role: "Junior AI Engineer ",
         location: "India",
         summary:
             "Working inside operational data processing workflows while actively building skills in Python automation, AI-assisted document extraction, and cloud architecture.",
